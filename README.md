@@ -1,1 +1,1 @@
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=alwqx&count_private=true&show_icons=true&theme=vue)](https://github.com/anuraghazra/github-readme-stats)
+[![Dashboard stats of @alwqx](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=9915368&image_size=auto&color_scheme=light)](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=9915368)
